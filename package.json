@@ -1,0 +1,31 @@
+{
+  "name": "ai-observability-investigator",
+  "version": "0.1.0",
+  "description": "An AI Agent that investigates application failures using Grafana and Grafana MCP Server to identify potential root causes.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaphaDorta/ai-observability-investigator.git"
+  },
+  "keywords": [
+    "nodejs",
+    "expressjs",
+    "grafana",
+    "mcp",
+    "ai-agent",
+    "applied-ai",
+    "root-cause-analysis",
+    "observability",
+    "opentelemetry"
+  ],
+  "author": "Raphael Siqueira Dorta",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/RaphaDorta/ai-observability-investigator/issues"
+  },
+  "homepage": "https://github.com/RaphaDorta/ai-observability-investigator#readme"
+}
